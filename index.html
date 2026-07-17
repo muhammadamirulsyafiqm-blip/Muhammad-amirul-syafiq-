@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Living Store</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f4f4}
+header{background:#1b8f3a;color:#fff;padding:18px;text-align:center}
+nav{background:#fff;padding:12px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+nav a{margin:0 15px;text-decoration:none;color:#1b8f3a;font-weight:bold}
+.hero{
+background:linear-gradient(135deg,#1b8f3a,#38b46d);
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+.hero h1{font-size:42px}
+.hero p{margin-top:10px}
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:#fff;
+color:#1b8f3a;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+padding:30px;
+}
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,.15);
+}
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+.card h3,.card p{padding:10px 15px}
+.price{
+font-size:22px;
+color:#1b8f3a;
+font-weight:bold;
+}
+.buy{
+display:block;
+margin:15px;
+padding:12px;
+background:#1b8f3a;
+color:white;
+text-decoration:none;
+text-align:center;
+border-radius:8px;
+}
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Forever Living Store</h1>
+<p>Produk Aloe Vera & Kesejahteraan</p>
+</header>
+
+<nav>
+<a href="#">Utama</a>
+<a href="#produk">Produk</a>
+<a href="#hubungi">Hubungi</a>
+</nav>
+
+<section class="hero">
+<h1>Selamat Datang</h1>
+<p>Pilih produk dan tempah terus melalui WhatsApp.</p>
+
+<a class="btn"
+href="https://wa.me/601175904116">
+Tempah Sekarang
+</a>
+</section>
+
+<section class="products" id="produk">
+
+<div class="card">
+<img src="https://via.placeholder.com/400x300?text=Aloe+Vera+Gel">
+<h3>Forever Aloe Vera Gel</h3>
+<p>Minuman aloe vera.</p>
+<p class="price">Hubungi untuk harga</p>
+<a class="buy"
+href="https://wa.me/601175904116?text=Hai,%20saya%20ingin%20tempah%20Forever%20Aloe%20Vera%20Gel">
+Tempah
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x300?text=Bee+Propolis">
+<h3>Bee Propolis</h3>
+<p>Produk berasaskan propolis lebah.</p>
+<p class="price">Hubungi untuk harga</p>
+<a class="buy"
+href="https://wa.me/601175904116?text=Hai,%20saya%20ingin%20tempah%20Bee%20Propolis">
+Tempah
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/400x300?text=Arctic+Sea">
+<h3>Forever Arctic Sea</h3>
+<p>Produk berasaskan minyak ikan.</p>
+<p class="price">Hubungi untuk harga</p>
+<a class="buy"
+href="https://wa.me/601175904116?text=Hai,%20saya%20ingin%20tempah%20Forever%20Arctic%20Sea">
+Tempah
+</a>
+</div>
+
+</section>
+
+<footer id="hubungi">
+<h2>Hubungi Kami</h2>
+<p>WhatsApp: 011-7590 4116</p>
+<p>&copy; 2026 Forever Living Store</p>
+</footer>
+
+</body>
+</html>
